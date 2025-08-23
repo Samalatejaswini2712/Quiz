@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML & CSS Quiz</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.question {
+  margin-bottom: 20px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #eee;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #ddd;
+  transform: scale(1.02);
+}
+
+button.correct {
+  background-color: #4CAF50;
+  color: white;
+}
+
+button.incorrect {
+  background-color: #f44336;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 10px;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  button {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+.End-button {
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 10px 20px; 
+  text-align: center;
+  text-decoration: none; 
+  display: inline-block;
+  font-size: 16px; 
+  border: none;
+  border-radius: 10px; 
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.End-button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+  <div class="container">
+<h1>HTML & CSS Quiz</h1>
+
+<div class="question">
+<h2>1. What does HTML stand for?</h2>
+<button onclick="checkAnswer(this,false)">Hyper Tool Multi Language</button>
+<button onclick="checkAnswer(this,true)">HyperText Markup Language</button>
+<button onclick="checkAnswer(this,false)">HighText Machine Language</button>
+<button onclick="checkAnswer(this,false)">None of the above</button>
+</div>
+
+<div class="question">
+<h2>2. Which tag is used to create a hyperlink in HTML?</h2>
+<button onclick="checkAnswer(this,true)">&lt;a&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;link&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;href&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;hyper&gt;</button>
+</div>
+
+<div class="question">
+<h2>3. Which HTML tag is used to display an image?</h2>
+<button onclick="checkAnswer(this,false)">&lt;picture&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;image&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;src&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;img&gt;</button>
+</div>
+
+<div class="question">
+<h2>4. Which tag is used for the largest heading in HTML?</h2>
+<button onclick="checkAnswer(this,false)">&lt;heading&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;h6&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;h1&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;title&gt;</button>
+</div>
+
+<div class="question">
+<h2>5. Which attribute is used to provide an alternative text for images?</h2>
+<button onclick="checkAnswer(this,false)">title</button>
+<button onclick="checkAnswer(this,false)">src</button>
+<button onclick="checkAnswer(this,false)">href</button>
+<button onclick="checkAnswer(this,true)">alt</button>
+</div>
+
+<div class="question">
+<h2>6. Which CSS property is used to change text color?</h2>
+<button onclick="checkAnswer(this,true)">color</button>
+<button onclick="checkAnswer(this,false)">text-style</button>
+<button onclick="checkAnswer(this,false)">font-color</button>
+<button onclick="checkAnswer(this,false)">background-color</button>
+</div>
+
+<div class="question">
+<h2>7. Which CSS property controls the size of text?</h2>
+<button onclick="checkAnswer(this,false)">text-size</button>
+<button onclick="checkAnswer(this,true)">font-size</button>
+<button onclick="checkAnswer(this,false)">size</button>
+<button onclick="checkAnswer(this,false)">font-weight</button>
+</div>
+
+<div class="question">
+<h2>8. How can you make a list with bullet points?</h2>
+<button onclick="checkAnswer(this,false)">&lt;ol&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;li&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;ul&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;list&gt;</button>
+</div>
+
+<div class="question">
+<h2>9. Which tag is used to create a line break in HTML?</h2>
+<button onclick="checkAnswer(this,false)">&lt;break&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;lb&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;newline&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;br&gt;</button>
+</div>
+
+<div class="question">
+<h2>10. Which CSS property is used to change the background color?</h2>
+<button onclick="checkAnswer(this,false)">color</button>
+<button onclick="checkAnswer(this,false)">bg</button>
+<button onclick="checkAnswer(this,true)">background-color</button>
+<button onclick="checkAnswer(this,false)">background-style</button>
+</div>
+
+<div class="question">
+<h2>11. Which tag is used to insert a table in HTML?</h2>
+<button onclick="checkAnswer(this,false)">&lt;tab&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;tr&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;table&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;td&gt;</button>
+</div>
+
+<div class="question">
+<h2>12. Which CSS property makes text bold?</h2>
+<button onclick="checkAnswer(this,false)">bold</button>
+<button onclick="checkAnswer(this,false)">text-bold</button>
+<button onclick="checkAnswer(this,true)">font-weight</button>
+<button onclick="checkAnswer(this,false)">weight</button>
+</div>
+
+<div class="question">
+<h2>13. Which tag is used to add a list item?</h2>
+<button onclick="checkAnswer(this,false)">&lt;item&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;list&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;li&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;ul&gt;</button>
+</div>
+
+<div class="question">
+<h2>14. Which CSS property is used to center text?</h2>
+<button onclick="checkAnswer(this,false)">align</button>
+<button onclick="checkAnswer(this,false)">center</button>
+<button onclick="checkAnswer(this,true)">text-align</button>
+<button onclick="checkAnswer(this,false)">justify</button>
+</div>
+
+<div class="question">
+<h2>15. Which tag defines a form in HTML?</h2>
+<button onclick="checkAnswer(this,false)">&lt;input&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;textarea&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;form&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;submit&gt;</button>
+</div>
+
+<div class="question">
+<h2>16. Which attribute is used to open a link in a new tab?</h2>
+<button onclick="checkAnswer(this,false)">newtab</button>
+<button onclick="checkAnswer(this,false)">open</button>
+<button onclick="checkAnswer(this,false)">link="_new"</button>
+<button onclick="checkAnswer(this,true)">target="_blank"</button>
+</div>
+
+<div class="question">
+<h2>17. Which CSS property controls the space inside an element?</h2>
+<button onclick="checkAnswer(this,false)">margin</button>
+<button onclick="checkAnswer(this,false)">spacing</button>
+<button onclick="checkAnswer(this,true)">padding</button>
+<button onclick="checkAnswer(this,false)">border</button>
+</div>
+
+<div class="question">
+<h2>18. Which CSS property controls the space outside an element?</h2>
+<button onclick="checkAnswer(this,false)">padding</button>
+<button onclick="checkAnswer(this,false)">spacing</button>
+<button onclick="checkAnswer(this,true)">margin</button>
+<button onclick="checkAnswer(this,false)">border</button>
+</div>
+
+<div class="question">
+<h2>19. Which tag is used for inserting a video in HTML5?</h2>
+<button onclick="checkAnswer(this,false)">&lt;movie&gt;</button>
+<button onclick="checkAnswer(this,true)">&lt;video&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;media&gt;</button>
+<button onclick="checkAnswer(this,false)">&lt;vid&gt;</button>
+</div>
+
+<div class="question">
+<h2>20. Which CSS property is used to make corners rounded?</h2>
+<button onclick="checkAnswer(this,false)">corner</button>
+<button onclick="checkAnswer(this,false)">round</button>
+<button onclick="checkAnswer(this,true)">border-radius</button>
+<button onclick="checkAnswer(this,false)">circle</button>
+</div>
+      <a href="quiz.html"class="End-button">End Test</a>
+
+</div>
+
+<script>
+function checkAnswer(button, isCorrect) {
+  if(isCorrect) {
+    button.classList.add("correct");
+  } else {
+    button.classList.add("incorrect");
+  }
+  let buttons = button.parentElement.querySelectorAll("button");
+  buttons.forEach(btn => btn.disabled = true);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DSA Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+       background-image: url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+      margin: 0;
+      padding: 20px;
+    }
+    .quiz-container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      margin-bottom: 10px;
+    }
+    .options button {
+      display: block;
+      width: 100%;
+      margin: 5px 0;
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: #e0e0e0;
+    }
+    .options button.correct {
+      background: #4CAF50;
+      color: white;
+    }
+    .options button.incorrect {
+      background: #F44336;
+      color: white;
+    }
+    .End-button {
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 10px 20px; 
+  text-align: center;
+  text-decoration: none; 
+  display: inline-block;
+  font-size: 16px; 
+  border: none;
+  border-radius: 10px; 
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.End-button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>DSA Quiz</h1>
+
+    <div>
+      <h2>1. Which data structure works on FIFO principle?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Stack</button>
+        <button onclick="checkAnswer(this, true)">Queue</button>
+        <button onclick="checkAnswer(this, false)">Tree</button>
+        <button onclick="checkAnswer(this, false)">Graph</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>2. What is the time complexity of binary search?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">O(n)</button>
+        <button onclick="checkAnswer(this, false)">O(n log n)</button>
+        <button onclick="checkAnswer(this, true)">O(log n)</button>
+        <button onclick="checkAnswer(this, false)">O(1)</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>3. Which data structure uses recursion naturally?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Queue</button>
+        <button onclick="checkAnswer(this, false)">Graph</button>
+        <button onclick="checkAnswer(this, true)">Stack</button>
+        <button onclick="checkAnswer(this, false)">Heap</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>4. What is the maximum number of children a binary tree node can have?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">1</button>
+        <button onclick="checkAnswer(this, false)">3</button>
+        <button onclick="checkAnswer(this, true)">2</button>
+        <button onclick="checkAnswer(this, false)">4</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>5. Which sorting algorithm has best case O(n) complexity?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Merge Sort</button>
+        <button onclick="checkAnswer(this, true)">Insertion Sort</button>
+        <button onclick="checkAnswer(this, false)">Quick Sort</button>
+        <button onclick="checkAnswer(this, false)">Heap Sort</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>6. What is the height of an empty binary tree?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">1</button>
+        <button onclick="checkAnswer(this, false)">0</button>
+        <button onclick="checkAnswer(this, true)">-1</button>
+        <button onclick="checkAnswer(this, false)">Depends</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>7. Which traversal of a BST gives sorted order?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Postorder</button>
+        <button onclick="checkAnswer(this, false)">Preorder</button>
+        <button onclick="checkAnswer(this, true)">Inorder</button>
+        <button onclick="checkAnswer(this, false)">Level order</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>8. Which data structure is used for BFS?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Stack</button>
+        <button onclick="checkAnswer(this, true)">Queue</button>
+        <button onclick="checkAnswer(this, false)">Heap</button>
+        <button onclick="checkAnswer(this, false)">Array</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>9. Which data structure is used for DFS?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Stack</button>
+        <button onclick="checkAnswer(this, false)">Queue</button>
+        <button onclick="checkAnswer(this, false)">Hash table</button>
+        <button onclick="checkAnswer(this, false)">Linked list</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>10. Minimum number of edges in a connected graph with n nodes?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">n</button>
+        <button onclick="checkAnswer(this, false)">0</button>
+        <button onclick="checkAnswer(this, true)">n-1</button>
+        <button onclick="checkAnswer(this, false)">n+1</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>11. Which heap is used in Dijkstra’s algorithm?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Max Heap</button>
+        <button onclick="checkAnswer(this, false)">Array</button>
+        <button onclick="checkAnswer(this, true)">Min Heap</button>
+        <button onclick="checkAnswer(this, false)">Stack</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>12. What is the space complexity of recursive Fibonacci?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">O(n)</button>
+        <button onclick="checkAnswer(this, false)">O(1)</button>
+        <button onclick="checkAnswer(this, false)">O(log n)</button>
+        <button onclick="checkAnswer(this, false)">O(n^2)</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>13. Which is not a stable sorting algorithm?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Merge Sort</button>
+        <button onclick="checkAnswer(this, true)">Heap Sort</button>
+        <button onclick="checkAnswer(this, false)">Bubble Sort</button>
+        <button onclick="checkAnswer(this, false)">Insertion Sort</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>14. Which data structure is used for function calls?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Stack</button>
+        <button onclick="checkAnswer(this, false)">Queue</button>
+        <button onclick="checkAnswer(this, false)">Graph</button>
+        <button onclick="checkAnswer(this, false)">Heap</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>15. Best time complexity of Quick Sort?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">O(n^2)</button>
+        <button onclick="checkAnswer(this, false)">O(log n)</button>
+        <button onclick="checkAnswer(this, true)">O(n log n)</button>
+        <button onclick="checkAnswer(this, false)">O(n)</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>16. Which graph algorithm detects negative weight cycle?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Bellman-Ford</button>
+        <button onclick="checkAnswer(this, false)">Prim’s</button>
+        <button onclick="checkAnswer(this, false)">Kruskal’s</button>
+        <button onclick="checkAnswer(this, false)">Dijkstra</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>17. Which hashing technique handles collisions?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">AVL Trees</button>
+        <button onclick="checkAnswer(this, true)">Chaining</button>
+        <button onclick="checkAnswer(this, false)">Sorting</button>
+        <button onclick="checkAnswer(this, false)">DFS</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>18. Which tree is always height-balanced?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Binary Tree</button>
+        <button onclick="checkAnswer(this, false)">Heap</button>
+        <button onclick="checkAnswer(this, true)">AVL Tree</button>
+        <button onclick="checkAnswer(this, false)">Graph</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>19. What is the worst case time complexity of linear search?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">O(1)</button>
+        <button onclick="checkAnswer(this, true)">O(n)</button>
+        <button onclick="checkAnswer(this, false)">O(log n)</button>
+        <button onclick="checkAnswer(this, false)">O(n log n)</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>20. Which algorithm is used for Minimum Spanning Tree?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Dijkstra</button>
+        <button onclick="checkAnswer(this, false)">Bellman-Ford</button>
+        <button onclick="checkAnswer(this, true)">Kruskal’s</button>
+        <button onclick="checkAnswer(this, true)">Prim’s</button>
+      </div>
+    </div>
+        <a href="quiz.html"class="End-button">End Test</a>
+  </div>
+
+  <script>
+    function checkAnswer(button, isCorrect) {
+      if (isCorrect) {
+        button.classList.add("correct");
+      } else {
+        button.classList.add("incorrect");
+      }
+      let buttons = button.parentElement.querySelectorAll("button");
+      buttons.forEach(btn => btn.disabled = true);
+    }
+  </script>
+</body>
+</html>

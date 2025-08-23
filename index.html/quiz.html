@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Quiz Application</title>
+    <style>
+      body {
+        background-image: url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+        margin: 0;
+        min-height: 100vh;
+        background-size: cover;
+        background-repeat: no-repeat;
+      }
+
+      .card {
+        width: 340px;
+        min-height: 380px;
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        margin: 60px auto;
+        font-family: Arial, sans-serif;
+        background-color: rgba(245, 245, 245, 0.916);
+        padding: 32px 24px;
+      }
+
+      .card h1 {
+        margin-bottom: 12px;
+        font-size: 2rem;
+        letter-spacing: 1px;
+      }
+
+      .card p {
+        margin-bottom: 24px;
+        font-size: 1.1rem;
+      }
+
+      .category-btns {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+
+      .quiz-btn {
+        width: 140px;
+        padding: 12px 0;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        background: whitesmoke;
+        color: black;
+        cursor: pointer;
+        transition: background 0.2s;
+        text-align: center;
+        text-decoration: none;
+        border: 2px solid plum;
+      }
+
+      .quiz-btn:hover {
+        background: plum;
+      }
+
+      .questions-label {
+        margin-bottom: 12px;
+        font-size: 1rem;
+        font-weight: bold;
+        text-align: center;
+      }
+      .btn-home {
+        width: 140px;
+        padding: 12px 0;
+        font-size: 1rem;
+        border: none;
+        border-radius: 6px;
+        background: whitesmoke;
+        color: black;
+        cursor: pointer;
+        transition: background 0.2s;
+        text-align: center;
+        text-decoration: none;
+        border: 2px solid plum;
+      }
+      .btn-home:hover {
+        background: plum;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Quiz</h1>
+      <p>Select category</p>
+      <div class="category-btns">
+        <a href="Programming.html" class="quiz-btn">Programming</a>
+        <a href="Dsa.html" class="quiz-btn">Dsa</a>
+      </div>
+      <div class="category-btns">
+        <a href="aptitude.html" class="quiz-btn">Aptitude</a>
+        <a href="entertainment.html" class="quiz-btn">Entertainment</a>
+      </div>
+      <a href="index.html" class="btn-home">Home</a>
+    </div>
+  </body>
+</html>

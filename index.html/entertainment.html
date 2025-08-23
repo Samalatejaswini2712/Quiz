@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entertainment Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("https://img.freepik.com/free-psd/3d-rendering-questions-background_23-2151455632.jpg");
+      margin: 0;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+    .quiz-container {
+      max-width: 800px;
+      width: 90%;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    h2 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    .options button {
+      display: block;
+      width: 100%;
+      margin: 5px 0;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      background: #e0e0e0;
+      transition: background 0.3s;
+    }
+    .options button.correct {
+      background: #4CAF50;
+      color: white;
+    }
+    .options button.incorrect {
+      background: #F44336;
+      color: white;
+    }
+    @media (max-width: 600px) {
+      h1 { 
+        font-size: 24px; 
+      }
+      h2 { 
+        font-size: 18px; 
+      }
+      .options button { 
+        font-size: 14px; 
+        padding: 10px; 
+      }
+      .quiz-container { 
+        padding: 15px; 
+      }
+    }
+    @media (max-width: 400px) {
+      h1 { 
+        font-size: 20px; 
+      }
+      h2 { 
+        font-size: 16px; 
+      }
+      .options button { 
+        font-size: 12px; 
+        padding: 8px; 
+      }
+      .quiz-container { 
+        padding: 10px; 
+      }
+    }
+    .End-button {
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 10px 20px; 
+  text-align: center;
+  text-decoration: none; 
+  display: inline-block;
+  font-size: 16px; 
+  border: none;
+  border-radius: 10px; 
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.End-button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Entertainment Quiz</h1>
+
+    <div>
+      <h2>1. Who played Iron Man in the Marvel movies?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Tobey Maguire</button>
+        <button onclick="checkAnswer(this, false)">Chris Evans</button>
+        <button onclick="checkAnswer(this, true)">Robert Downey Jr.</button>
+        <button onclick="checkAnswer(this, false)">Chris Hemsworth</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>2. Which TV show features Sheldon Cooper?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Friends</button>
+        <button onclick="checkAnswer(this, true)">The Big Bang Theory</button>
+        <button onclick="checkAnswer(this, false)">How I Met Your Mother</button>
+        <button onclick="checkAnswer(this, false)">Breaking Bad</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>3. Who won the Oscar for Best Actor in 2022?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Will Smith</button>
+        <button onclick="checkAnswer(this, false)">Leonardo DiCaprio</button>
+        <button onclick="checkAnswer(this, false)">Brad Pitt</button>
+        <button onclick="checkAnswer(this, true)">Anthony Hopkins</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>4. Which movie features the song 'Let It Go'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Tangled</button>
+        <button onclick="checkAnswer(this, true)">Frozen</button>
+        <button onclick="checkAnswer(this, false)">Moana</button>
+        <button onclick="checkAnswer(this, false)">Encanto</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>5. Who directed 'Avatar: The Way of Water'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Steven Spielberg</button>
+        <button onclick="checkAnswer(this, true)">James Cameron</button>
+        <button onclick="checkAnswer(this, false)">Christopher Nolan</button>
+        <button onclick="checkAnswer(this, false)">Peter Jackson</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>6. Which singer is known as the 'Queen of Pop'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Madonna</button>
+        <button onclick="checkAnswer(this, false)">Lady Gaga</button>
+        <button onclick="checkAnswer(this, false)">Beyoncé</button>
+        <button onclick="checkAnswer(this, false)">Rihanna</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>7. In which movie did Tom Hanks play a character stranded on an island?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Cast Away</button>
+        <button onclick="checkAnswer(this, false)">Sully</button>
+        <button onclick="checkAnswer(this, false)">Forrest Gump</button>
+        <button onclick="checkAnswer(this, false)">Saving Private Ryan</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>8. Which superhero is known as 'The Caped Crusader'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Superman</button>
+        <button onclick="checkAnswer(this, true)">Batman</button>
+        <button onclick="checkAnswer(this, false)">Spider-Man</button>
+        <button onclick="checkAnswer(this, false)">Iron Man</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>9. Who played Joker in the 2019 movie 'Joker'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Heath Ledger</button>
+        <button onclick="checkAnswer(this, true)">Joaquin Phoenix</button>
+        <button onclick="checkAnswer(this, false)">Jared Leto</button>
+        <button onclick="checkAnswer(this, false)">Jack Nicholson</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>10. Which streaming platform produces 'Stranger Things'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Amazon Prime</button>
+        <button onclick="checkAnswer(this, true)">Netflix</button>
+        <button onclick="checkAnswer(this, false)">Disney+</button>
+        <button onclick="checkAnswer(this, false)">Hulu</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>11. Who sang 'Shape of You'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Ed Sheeran</button>
+        <button onclick="checkAnswer(this, false)">Justin Bieber</button>
+        <button onclick="checkAnswer(this, false)">Shawn Mendes</button>
+        <button onclick="checkAnswer(this, false)">Bruno Mars</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>12. Which movie is part of the 'Fast & Furious' series?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Furious 7</button>
+        <button onclick="checkAnswer(this, false)">Need for Speed</button>
+        <button onclick="checkAnswer(this, false)">Death Race</button>
+        <button onclick="checkAnswer(this, false)">Rush Hour</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>13. Who plays Spider-Man in MCU?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Tom Holland</button>
+        <button onclick="checkAnswer(this, false)">Andrew Garfield</button>
+        <button onclick="checkAnswer(this, false)">Tobey Maguire</button>
+        <button onclick="checkAnswer(this, false)">Chris Pratt</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>14. Which TV series features the Lannister family?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Game of Thrones</button>
+        <button onclick="checkAnswer(this, false)">The Witcher</button>
+        <button onclick="checkAnswer(this, false)">Vikings</button>
+        <button onclick="checkAnswer(this, false)">The Crown</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>15. Who directed 'Inception'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Christopher Nolan</button>
+        <button onclick="checkAnswer(this, false)">James Cameron</button>
+        <button onclick="checkAnswer(this, false)">Martin Scorsese</button>
+        <button onclick="checkAnswer(this, false)">Steven Spielberg</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>16. Which singer is known for 'Bad Romance'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Lady Gaga</button>
+        <button onclick="checkAnswer(this, false)">Madonna</button>
+        <button onclick="checkAnswer(this, false)">Katy Perry</button>
+        <button onclick="checkAnswer(this, false)">Beyoncé</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>17. Which animated movie features Olaf?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Frozen</button>
+        <button onclick="checkAnswer(this, false)">Moana</button>
+        <button onclick="checkAnswer(this, false)">Tangled</button>
+        <button onclick="checkAnswer(this, false)">Zootopia</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>18. Who played Katniss in 'The Hunger Games'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Jennifer Lawrence</button>
+        <button onclick="checkAnswer(this, false)">Emma Watson</button>
+        <button onclick="checkAnswer(this, false)">Shailene Woodley</button>
+        <button onclick="checkAnswer(this, false)">Kristen Stewart</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>19. Which movie features "I am your father"?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, false)">Star Trek</button>
+        <button onclick="checkAnswer(this, true)">Star Wars: The Empire Strikes Back</button>
+        <button onclick="checkAnswer(this, false)">Guardians of the Galaxy</button>
+        <button onclick="checkAnswer(this, false)">Avatar</button>
+      </div>
+    </div>
+
+    <div>
+      <h2>20. Who voiced Woody in 'Toy Story'?</h2>
+      <div class="options">
+        <button onclick="checkAnswer(this, true)">Tom Hanks</button>
+        <button onclick="checkAnswer(this, false)">Tim Allen</button>
+        <button onclick="checkAnswer(this, false)">Robin Williams</button>
+        <button onclick="checkAnswer(this, false)">John Goodman</button>
+      </div>
+    </div>
+        <a href="quiz.html"class="End-button">End Test</a>
+  </div>
+
+  <script>
+    function checkAnswer(button, isCorrect) {
+      if (isCorrect) {
+        button.classList.add("correct");
+      } else {
+        button.classList.add("incorrect");
+      }
+      let buttons = button.parentElement.querySelectorAll("button");
+      buttons.forEach(btn => btn.disabled = true);
+    }
+  </script>
+</body>
+</html>
